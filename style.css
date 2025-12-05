@@ -1,0 +1,33 @@
+h1 {color: rgb(0, 0, 0);
+background-color: rgb(212, 157, 112);}
+h2 {color: rgb(0, 0, 0);
+background-color: rgb(212, 157, 112);}
+a {
+    color: white;
+    background-color: blue;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 16px;
+    border: 1px red solid;
+    border-radius: 5px;
+    display: block;
+    width: 25%;
+    margin: auto;
+}
+div{
+   background-color: rgb(45, 45, 45);
+    padding: 12px;
+    margin: 24px 0;
+    color: white;
+    width: 80%;
+}
+img {
+
+    width: 50%;
+}
+body {
+    background-color: rgb(145, 124, 87);
+}
+p {font-family: 'Times New Roman', Times, serif;}
+li{font-size: 150% ;
+font-family: Verdana, Geneva, Tahoma, sans-serif;}
